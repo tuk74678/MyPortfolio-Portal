@@ -1,25 +1,38 @@
-.main-container {
+:host {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  position: relative;
 }
-.main-content {
-  flex: 1;
+
+.main-container {
   display: flex;
   flex-direction: column;
-  padding-top: 8rem;
-  padding-bottom: 5rem;
-  padding-left: 2rem;
-  padding-right: 2rem;
-  max-width: 1600px;
-  margin: 0 auto;
-  width: 100%;
-  background-color: rgb(44 41 41 / 0.66);
-  backdrop-filter: blur(8px);
-}
-router-outlet + * {
   width: 100%;
   flex: 1;
 }
 
+.main-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(44 41 41 / 0.66);
+  backdrop-filter: blur(8px);
+}
+
+app-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+app-footer {
+  width: 100%;
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+}

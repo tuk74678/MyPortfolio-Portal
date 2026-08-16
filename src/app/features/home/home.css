@@ -16,8 +16,12 @@ section{
   gap: 10rem;
 }
 .home img{
-  width: 30vw;
+  width: 50vw;
+  height: 50vh;
+  max-height: 350px;
+  max-width: 350px;
   border-radius: 50%;
+  object-fit: cover;
 }
 .info-box{
   display: flex;
@@ -36,6 +40,13 @@ section{
   font-size: 4rem;
   font-weight: 600;
   text-wrap: nowrap;
+}
+.info-text span{
+  background: linear-gradient(90deg,rgba(166, 45, 132, 1) 1%, rgba(169, 87, 199, 1) 36%,
+              rgba(62, 109, 179, 1) 80%, rgba(83, 109, 237, 1) 100%);
+  background-clip: text;
+  color: transparent;
+  font-size: 2rem;
 }
 .btn-group{
   display: flex;
@@ -61,7 +72,7 @@ section{
 .my-socials i{
   font-size: 1.5rem;
   cursor: pointer;
-  transtion: 0.2s ease-in-out;
+  transition: 0.2s ease-in-out;
 }
 
 /*h1{*/
